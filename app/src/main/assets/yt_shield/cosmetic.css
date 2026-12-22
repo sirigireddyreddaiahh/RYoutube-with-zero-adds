@@ -1,0 +1,81 @@
+ytm-promoted-sparkles-web-renderer, ytm-promoted-video-renderer,
+ytm-ad-slot-renderer, ad-slot-renderer, ytm-mealbar-promo-renderer,
+ytm-companion-slot-renderer, ytm-promoted-sparkles-text-search-renderer,
+ytm-shorts-ad-renderer, ytm-app-promo-banner,
+ytm-mobile-topbar-renderer a[href*="intent:" i],
+ytm-mobile-topbar-renderer button[aria-label*="Open App" i],
+.mobile-topbar-header-content a.topbar-menu-button-avatar-button[href*="open_app"],
+ytm-bottom-sheet-renderer a[href*="intent:" i],
+[data-ts-open-app] { display:none !important; }
+#movie_player, #movie_player :is(button,video,.ytp-chrome-controls) { touch-action:manipulation; }
+ytm-ad-slot-renderer, ytm-promoted-sparkles-web-renderer,
+ytm-video-display-full-buttoned-ad-renderer, ytm-promoted-video-renderer,
+ytm-in-feed-ad-layout-renderer, ytm-companion-ad-renderer,
+ytm-ad-preview-renderer, ytm-statement-banner-ad-renderer,
+ytm-promoted-sparkles-text-search-renderer, ytm-ad-layout-renderer,
+ytm-rich-item-renderer:has(ytm-ad-slot-renderer),
+ytm-reel-item-renderer:has(ytm-shorts-ad-renderer),
+ytm-search-ad-renderer, ytm-carousel-ad-renderer,
+.ytp-ad-overlay-container .ytp-ad-overlay-slot { display:none !important; }
+@media (prefers-color-scheme: dark) {
+  html, body, ytm-app {
+    color-scheme:dark;
+    --yt-spec-base-background:#0f0f0f;
+    --yt-spec-raised-background:#212121;
+    --yt-spec-text-primary:#f1f1f1;
+    --yt-spec-text-secondary:#aaa;
+    background-color:#0f0f0f !important;
+    color:#f1f1f1;
+  }
+  ytm-watch-metadata, ytm-slim-video-metadata-renderer, ytm-comments-entry-point-header-renderer,
+  ytm-item-section-renderer, ytm-watch-next-secondary-results-renderer {
+    background-color:#0f0f0f !important;
+    color:#f1f1f1;
+  }
+}
+ytm-in-feed-ad-layout-renderer, ytm-display-ad-renderer,
+ytm-promoted-video-wrapper-renderer, ytm-ad-break-service-renderer,
+ytm-banner-promo-renderer, ytm-search-ad-renderer,
+ytm-player-legacy-desktop-watch-ads-renderer,
+ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer,
+ytd-promoted-sparkles-web-renderer { display:none !important; }
+html[dark], html[dark] body, html[dark] ytm-app {
+  color-scheme: dark !important;
+  --yt-spec-base-background:#0f0f0f !important;
+  --yt-spec-raised-background:#252525 !important;
+  --yt-spec-menu-background:#252525 !important;
+  --yt-spec-general-background-a:#0f0f0f !important;
+  --yt-spec-general-background-b:#0f0f0f !important;
+  --yt-spec-text-primary:#f1f1f1 !important;
+  --yt-spec-text-secondary:#aaa !important;
+  --yt-spec-icon-active-other:#fff !important;
+  --yt-spec-icon-inactive:#bbb !important;
+  --yt-spec-call-to-action:#65b7ff !important;
+  --yt-spec-badge-chip-background:#303030 !important;
+  --yt-spec-10-percent-layer:rgba(255,255,255,.12) !important;
+  --yt-spec-static-brand-white:#fff;
+  background:#0f0f0f !important;
+  color:#f1f1f1 !important;
+}
+html[dark] :is(ytm-mobile-topbar-renderer,.mobile-topbar-header,ytm-pivot-bar-renderer,
+ytm-chip-cloud-renderer,ytm-comments-entry-point-header-renderer,ytm-engagement-panel-section-list-renderer,
+ytm-menu-popup-renderer,ytm-bottom-sheet-renderer,.bottom-sheet-container,.dialog,ytm-dialog-renderer,
+ytm-comment-thread-renderer,.mobile-topbar-header-content,.mobile-topbar-header-sign-in-button) {
+  background-color:#161616 !important; color:#f1f1f1 !important;
+}
+html[dark] :is(ytm-video-with-context-renderer,ytm-compact-video-renderer,ytm-watch-metadata,
+ytm-slim-video-metadata-renderer,ytm-video-owner-renderer,ytm-pivot-bar-renderer,
+ytm-mobile-topbar-renderer,ytm-comment-renderer,ytm-item-section-renderer)
+:is(h1,h2,h3,h4,.media-item-headline,.media-item-info,.media-item-metadata,.compact-media-item-headline,
+.yt-core-attributed-string,.yt-core-attributed-string--white-space-pre-wrap,
+.yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal,
+.yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text,.yt-spec-icon-shape,yt-icon) {
+  color:#f1f1f1 !important;
+}
+html[dark] :is(ytm-slim-video-action-bar-renderer,ytm-slim-video-metadata-renderer,ytm-watch-metadata,
+ytm-mobile-topbar-renderer,ytm-pivot-bar-renderer) button:not([aria-label*="subscribe" i]) svg:not(.yt-logo-icon) {
+  fill:currentColor; color:#eee !important;
+}
+html[dark] :is(ytm-slim-video-action-bar-renderer,ytm-watch-metadata,ytm-slim-video-metadata-renderer)
+button[aria-label*="subscribe" i] { background:#eee !important; color:#111 !important; }
+html[dark] button[aria-label*="subscribe" i] .yt-core-attributed-string {color:inherit !important}
