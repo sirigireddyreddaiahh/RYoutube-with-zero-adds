@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+  <title id="title">How RYoutube applies YouTube ad filtering</title>
+  <desc id="desc">RYoutube loads the mobile YouTube site in GeckoView. uBlock checks network requests; YouTube-specific CSS and player helpers act inside the page; SponsorBlock can skip community-submitted timestamps. All filtering is best effort.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8b8d8"/></marker>
+    <style>
+      text{font-family:Segoe UI,Arial,sans-serif;fill:#f6f8ff}
+      .card{fill:#17243a;stroke:#54709b;stroke-width:2}
+      .boxTitle{font-size:21px;font-weight:700}
+      .copy{font-size:16px;fill:#d4def0}
+      .tag{font-size:14px;font-weight:700}
+      .line{stroke:#a8b8d8;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1100" height="760" rx="24" fill="#0d1423"/>
+  <text x="48" y="58" font-size="30" font-weight="700">RYoutube: filtering inside one GeckoView app</text>
+  <text x="48" y="88" font-size="16" fill="#bdcbe1">The YouTube website and player still control what gets delivered.</text>
+
+  <rect class="card" x="48" y="125" width="250" height="112" rx="16"/>
+  <text class="boxTitle" x="72" y="163">RYoutube Android app</text>
+  <text class="copy" x="72" y="191">Starts one web session</text>
+  <text class="copy" x="72" y="215">No system VPN</text>
+
+  <path class="line" d="M298 181H390"/>
+  <rect class="card" x="400" y="125" width="270" height="112" rx="16"/>
+  <text class="boxTitle" x="424" y="163">GeckoView session</text>
+  <text class="copy" x="424" y="191">Loads m.youtube.com</text>
+  <text class="copy" x="424" y="215">Runs bundled extensions</text>
+
+  <path class="line" d="M670 181H760"/>
+  <rect class="card" x="770" y="125" width="282" height="112" rx="16"/>
+  <text class="boxTitle" x="794" y="163">YouTube page + player</text>
+  <text class="copy" x="794" y="191">Feed, account, video</text>
+  <text class="copy" x="794" y="215">Served by YouTube</text>
+
+  <path class="line" d="M535 237V291H200V329"/>
+  <path class="line" d="M535 291H550V329"/>
+  <path class="line" d="M535 291H900V329"/>
+
+  <rect class="card" x="48" y="342" width="305" height="220" rx="16"/>
+  <rect x="68" y="361" width="134" height="27" rx="13" fill="#2858a5"/>
+  <text class="tag" x="84" y="380">REQUEST FILTER</text>
+  <text class="boxTitle" x="68" y="420">uBlock Origin</text>
+  <text class="copy" x="68" y="452">Checks requests against</text>
+  <text class="copy" x="68" y="477">enabled filter rules.</text>
+  <text class="copy" x="68" y="511">Matches may be blocked;</text>
+  <text class="copy" x="68" y="536">unmatched requests load.</text>
+
+  <rect class="card" x="398" y="342" width="305" height="220" rx="16"/>
+  <rect x="418" y="361" width="134" height="27" rx="13" fill="#6a4e9b"/>
+  <text class="tag" x="433" y="380">PAGE + PLAYER</text>
+  <text class="boxTitle" x="418" y="420">YouTube helpers</text>
+  <text class="copy" x="418" y="452">CSS hides known ad slots.</text>
+  <text class="copy" x="418" y="477">Marked ads: try skip;</text>
+  <text class="copy" x="418" y="502">otherwise mute and speed</text>
+  <text class="copy" x="418" y="527">up short clips.</text>
+
+  <rect class="card" x="748" y="342" width="304" height="220" rx="16"/>
+  <rect x="768" y="361" width="118" height="27" rx="13" fill="#36735c"/>
+  <text class="tag" x="784" y="380">COMMUNITY DATA</text>
+  <text class="boxTitle" x="768" y="420">SponsorBlock</text>
+  <text class="copy" x="768" y="452">Looks up submitted sponsor</text>
+  <text class="copy" x="768" y="477">timestamps via its service.</text>
+  <text class="copy" x="768" y="511">May seek past a matching</text>
+  <text class="copy" x="768" y="536">segment; needs a submission.</text>
+
+  <path class="line" d="M900 562V603H735"/>
+  <rect x="365" y="603" width="370" height="78" rx="16" fill="#332b22" stroke="#b68d52" stroke-width="2"/>
+  <text x="390" y="636" font-size="20" font-weight="700">Best effort, not a 100% guarantee</text>
+  <text class="copy" x="390" y="660">New ads or player changes can bypass filters.</text>
+
+  <rect x="48" y="701" width="1004" height="34" rx="10" fill="#202b3d"/>
+  <text x="68" y="724" font-size="15" fill="#d4def0">Scope: this GeckoView session only. Other phone apps and native YouTube are not filtered by RYoutube.</text>
+</svg>
